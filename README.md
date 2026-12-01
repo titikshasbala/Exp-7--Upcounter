@@ -145,6 +145,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/daf06c9f-7dcf-4f0b-a848-9527e735e76b" />
 
 
 ## Viva-Voce Questions
